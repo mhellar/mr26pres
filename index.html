@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Build Log</title>
+<link rel="stylesheet" href="reveal/dist/reset.css">
+<link rel="stylesheet" href="reveal/dist/reveal.css">
+<link rel="stylesheet" href="reveal/dist/theme/black.css">
+<style>
+  :root { --accent:#7cf0c5; --muted:#8a8f98; }
+  .reveal { font-family: ui-sans-serif, -apple-system, "Helvetica Neue", sans-serif; }
+  .reveal h1, .reveal h2 { font-family: inherit; text-transform:none; letter-spacing:-0.02em; }
+  .reveal .slides section.media { height:100%; display:flex !important; align-items:center; justify-content:center; gap:4%; padding:0; top:0 !important; }
+  .media video, .media img { max-height:96vh; max-height:680px; max-width:62%; object-fit:contain; border-radius:10px; margin:0; box-shadow:0 10px 40px rgba(0,0,0,.6); }
+  .media.wide video, .media.wide img { max-width:78%; }
+  .media .cap { width:30%; text-align:left; }
+  .media.wide { flex-direction:column; gap:12px; }
+  .media.wide .cap { width:78%; display:flex; gap:24px; align-items:baseline; }
+  .cap .n { color:var(--muted); font-size:.5em; font-variant-numeric:tabular-nums; }
+  .cap .date { color:var(--accent); font-size:.9em; font-weight:600; display:block; margin:.1em 0 .3em; }
+  .cap p { font-size:.6em; color:#d6d8dc; line-height:1.35; margin:0; }
+  .timeline { position:fixed; left:0; right:0; bottom:0; height:4px; background:#222; z-index:30; }
+  .reveal .progress { height:4px; color:var(--accent); }
+  .hint { color:var(--muted); font-size:.45em; }
+</style>
+</head>
+<body>
+<div class="reveal"><div class="slides">
+<section>
+  <h1>Electronic Studio Projects</h1>
+  <p style="color:var(--accent)">Sep 25 → Nov 26, 2026</p>
+  <p class="hint">Art × Robotics Salon · Mission Robotics · Nov 30</p>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/01_2026-09-25_poster.jpg" src="media/01_2026-09-25.mp4"></video>
+  <div class="cap"><span class="n">01 / 22</span><span class="date">Sep 25</span><p>I learned about MCP and connected Claude to TouchDesigner, and got a laser driver working for some old gear that was EOL'd in 2020!!</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/03_2026-10-01_poster.jpg" src="media/03_2026-10-01.mp4"></video>
+  <div class="cap"><span class="n">02 / 22</span><span class="date">Sep 28</span><p>MCP to KiCad (electronics CAD design app).</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/02_2026-09-28_poster.jpg" src="media/02_2026-09-28.mp4"></video>
+  <div class="cap"><span class="n">03 / 22</span><span class="date">Oct 1</span><p>I have this nice CNC machine, and Claude converted the KiCad output to perfect G-code after reading the manual!</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/04_2026-10-01_poster.jpg" src="media/04_2026-10-01.mp4"></video>
+  <div class="cap"><span class="n">04 / 22</span><span class="date">Oct 1</span><p>ESP32-S3 microcontroller, I2S audio amp, I2C screen, and buttons! New instrument prototype!</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/05_2026-10-02_poster.jpg" src="media/05_2026-10-02.mp4"></video>
+  <div class="cap"><span class="n">05 / 22</span><span class="date">Oct 2</span><p>The ESP32-S3 Mini only has 2 MB of flash, so I had Claude use a port of Software Automatic Mouth (SAM), a 1980s text-to-speech library, to generate the sounds on the fly instead of storing samples, and then I can manipulate them!</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/06_2026-10-02_poster.jpg" src="media/06_2026-10-02.mp4"></video>
+  <div class="cap"><span class="n">06 / 22</span><span class="date">Oct 2</span><p>Added a keyboard.</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/07_2026-10-05_poster.jpg" src="media/07_2026-10-05.mp4"></video>
+  <div class="cap"><span class="n">07 / 22</span><span class="date">Oct 5</span><p>Added a knob, then took some pictures of the assembled electronics next to a ruler, and Claude generated a laser-cut case! I still do all the assembly and soldering.</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/10_2026-10-12_poster.jpg" src="media/10_2026-10-12.mp4"></video>
+  <div class="cap"><span class="n">08 / 22</span><span class="date">Oct 12</span><p>By now I'm getting pretty fast at the builds, so I made a lean version with a speaker and a slimmer profile.</p></div>
+</section>
+<section class="media ">
+  <img src="media/11_2026-10-14.jpg" alt="">
+  <div class="cap"><span class="n">09 / 22</span><span class="date">Oct 14</span><p>PCB detail.</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/12_2026-10-15_poster.jpg" src="media/12_2026-10-15.mp4"></video>
+  <div class="cap"><span class="n">10 / 22</span><span class="date">Oct 15</span><p>Took a break from the first instrument and made this one. It acts as a Wi-Fi hotspot and serves a web interface to play it.</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/13_2026-10-17_poster.jpg" src="media/13_2026-10-17.mp4"></video>
+  <div class="cap"><span class="n">11 / 22</span><span class="date">Oct 17</span><p>Took a break from sound altogether and made a breakout board for HUB75 LED panels that you can drive over Wi-Fi, in like 2 hours, including milling and soldering!!!</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/14_2026-10-24_poster.jpg" src="media/14_2026-10-24.mp4"></video>
+  <div class="cap"><span class="n">12 / 22</span><span class="date">Oct 24</span><p>Ported the multitouch code to an ESP32-P4 touchscreen (beast!!) because my AliExpress haul arrived!</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/15_2026-10-24_poster.jpg" src="media/15_2026-10-24.mp4"></video>
+  <div class="cap"><span class="n">13 / 22</span><span class="date">Oct 24</span><p>Claude MCP in TouchDesigner sending audio-reactive visuals to my LED panel over sACN via Wi-Fi!</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/16_2026-10-25_poster.jpg" src="media/16_2026-10-25.mp4"></video>
+  <div class="cap"><span class="n">14 / 22</span><span class="date">Oct 25</span><p>Scored 10 more LED panels on eBay!!</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/17_2026-10-25_poster.jpg" src="media/17_2026-10-25.mp4"></video>
+  <div class="cap"><span class="n">15 / 22</span><span class="date">Oct 25</span><p>Made a piece that recites the Chinese version of the Diamond Sutra with the SAM engine!</p><p style="font-size:.45em;color:var(--muted);margin-top:.8em">The Chinese text is Kumārajīva's translation from 401 CE. A woodblock-printed copy found in the Dunhuang caves, dated 868 CE, is the world's oldest dated printed book. Here, a 1982 speech synthesizer reads it aloud.</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/18_2026-10-25_poster.jpg" src="media/18_2026-10-25.mp4"></video>
+  <div class="cap"><span class="n">16 / 22</span><span class="date">Oct 25</span><p>LED panel fun!</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/19_2026-11-03_poster.jpg" src="media/19_2026-11-03.mp4"></video>
+  <div class="cap"><span class="n">17 / 22</span><span class="date">Nov 3</span><p>Lasers!! TouchDesigner + Claude MCP</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/20_2026-11-04_poster.jpg" src="media/20_2026-11-04.mp4"></video>
+  <div class="cap"><span class="n">18 / 22</span><span class="date">Nov 4</span><p>Laser Mapping!! Pointed a camera at the screen and asked Claude to align laser with projector!!!</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/21_2026-11-05_poster.jpg" src="media/21_2026-11-05.mp4"></video>
+  <div class="cap"><span class="n">19 / 22</span><span class="date">Nov 5</span><p>More laser mapping!!</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/23_2026-11-15_poster.jpg" src="media/23_2026-11-15.mp4"></video>
+  <div class="cap"><span class="n">20 / 22</span><span class="date">Nov 15</span><p>New board: ESP32-S3 T-Display with a color screen, plus a new laser-cut wheel. It streams from the Internet Archive and you can scratch it!</p></div>
+</section>
+<section class="media wide">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/24_2026-11-22_poster.jpg" src="media/24_2026-11-22.mp4"></video>
+  <div class="cap"><span class="n">21 / 22</span><span class="date">Nov 22</span><p>Highly modded M-Wave FM1 synth with my custom firmware driving a DAW over MIDI!!</p></div>
+</section>
+<section class="media ">
+  <video data-autoplay loop muted playsinline preload="metadata" poster="media/25_2026-11-26_poster.jpg" src="media/25_2026-11-26.mp4"></video>
+  <div class="cap"><span class="n">22 / 22</span><span class="date">Nov 26</span><p>Thanksgiving at my parents' place: made new firmware for the M-Wave pocket amp that lets you manipulate an audio loop with 3 different bass synths.</p></div>
+</section>
+<section>
+  <h2>Thank you</h2>
+  <p class="hint">Come play with it at the table.</p>
+</section>
+</div></div>
+<script src="reveal/dist/reveal.js"></script>
+<script>
+  Reveal.initialize({ hash:true, controls:true, progress:true, center:true, transition:'fade', width:1280, height:720 });
+  // Sound is ON by default. Press M to mute/unmute.
+  // Browsers only allow sound after a click/keypress — advancing past the title slide counts.
+  let soundOn = true;
+  function applySound(){
+    document.querySelectorAll('video').forEach(v=>{ v.muted = true; });
+    const v = Reveal.getCurrentSlide().querySelector('video');
+    if(!v) return;
+    v.muted = !soundOn;
+    const p = v.play();
+    if(p) p.catch(()=>{ v.muted = true; v.play(); });  // blocked: fall back to muted
+  }
+  Reveal.on('ready', applySound);
+  Reveal.on('slidechanged', applySound);
+  Reveal.addKeyBinding({keyCode:77, key:'M', description:'Toggle video sound'}, ()=>{ soundOn=!soundOn; applySound(); });
+</script>
+</body>
+</html>
