@@ -1,6 +1,6 @@
 # Electronic Studio Projects
 
-Reveal.js deck for the Art × Robotics Salon at Mission Robotics (Nov 30, 2026).
+Reveal.js deck for the Intelligence × Design Salon at Mission Robotics (Nov 30, 2026).
 
 Open `index.html` in a browser, or serve the folder (e.g. VS Code Live Server).
 
