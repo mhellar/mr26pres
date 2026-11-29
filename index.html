@@ -23,6 +23,15 @@
   .timeline { position:fixed; left:0; right:0; bottom:0; height:4px; background:#222; z-index:30; }
   .reveal .progress { height:4px; color:var(--accent); }
   .hint { color:var(--muted); font-size:.45em; }
+  .tech h2 { margin-bottom:.4em; }
+  .tech-wrap { display:flex; gap:40px; align-items:center; text-align:left; }
+  .tech-grid { flex:1; display:grid; grid-template-columns:1fr 1fr; gap:18px 36px; }
+  .tech-grid h3 { color:var(--accent); font-size:.55em; margin:0 0 .2em; text-transform:none; }
+  .tech-grid p { font-size:.48em; color:#d6d8dc; line-height:1.4; margin:0; }
+  .qr { display:flex; flex-direction:column; align-items:center; gap:8px; }
+  .qr img { width:240px; height:240px; margin:0; border-radius:8px; background:#fff; }
+  .qr span { color:var(--muted); font-size:.35em; }
+  .qr .insta { color:#d6d8dc; font-size:.45em; margin-top:6px; } .qr .insta b { color:var(--accent); }
 </style>
 </head>
 <body>
@@ -34,7 +43,7 @@
 </section>
 <section class="media ">
   <video data-autoplay loop muted playsinline preload="metadata" poster="media/01_2026-09-25_poster.jpg" src="media/01_2026-09-25.mp4"></video>
-  <div class="cap"><span class="n">01 / 18</span><span class="date">Sep 25</span><p>I learned about MCP and connected Claude to TouchDesigner, and got a laser driver working for some old gear that was EOL'd in 2020!!</p></div>
+  <div class="cap"><span class="n">01 / 18</span><span class="date">Sep 25</span><p>I learned about MCP and connected Claude to TouchDesigner (a media programming environment), then got my first-gen LaserCube (2020) working again, even though its TouchDesigner driver was abandoned years ago!!</p></div>
 </section>
 <section class="media ">
   <video data-autoplay loop muted playsinline preload="metadata" poster="media/03_2026-10-01_poster.jpg" src="media/03_2026-10-01.mp4"></video>
@@ -50,7 +59,7 @@
 </section>
 <section class="media ">
   <video data-autoplay loop muted playsinline preload="metadata" poster="media/05_2026-10-02_poster.jpg" src="media/05_2026-10-02.mp4"></video>
-  <div class="cap"><span class="n">05 / 18</span><span class="date">Oct 2</span><p>The ESP32-S3 Mini only has 2 MB of flash, so I had Claude use a port of Software Automatic Mouth (SAM), a 1980s text-to-speech library, to generate the sounds on the fly also added a sequencer, and then I can manipulate them!</p></div>
+  <div class="cap"><span class="n">05 / 18</span><span class="date">Oct 2</span><p>The ESP32-S3 Mini only has 2 MB, not enough for samples, so Claude ported SAM (a 1980s text-to-speech engine) to make the sounds on the fly. Added a sequencer so I can mess with them!</p></div>
 </section>
 <section class="media ">
   <video data-autoplay loop muted playsinline preload="metadata" poster="media/07_2026-10-05_poster.jpg" src="media/07_2026-10-05.mp4"></video>
@@ -104,9 +113,19 @@
   <video data-autoplay loop muted playsinline preload="metadata" poster="media/25_2026-11-26_poster.jpg" src="media/25_2026-11-26.mp4"></video>
   <div class="cap"><span class="n">18 / 18</span><span class="date">Nov 26</span><p>Thanksgiving at my parents' place: made new firmware for the M-Wave pocket amp that lets you manipulate an audio loop with 3 different bass synths.</p></div>
 </section>
-<section>
+<section class="tech">
   <h2>Thank you</h2>
-  <p class="hint">Come play with it at the table.</p>
+  <p class="hint" style="margin-top:-.6em">Tools &amp; tech · come play with it at the table</p>
+  <div class="tech-wrap">
+    <div class="tech-grid">
+      <div><h3>AI</h3><p>Claude + MCP servers<br>TouchDesigner MCP · KiCad MCP</p></div>
+      <div><h3>Design &amp; fab</h3><p>KiCad · CNC milling (G-code)<br>Laser-cut cases &amp; wheels</p></div>
+      <div><h3>Boards</h3><p>ESP32-S3 · S3 Mini · S3 T-Display<br>ESP32-P4 touchscreen</p></div>
+      <div><h3>Sound</h3><p>SAM (1982 speech synth) · FAUST DSP<br>I2S amp · MIDI → DAW · M-Wave FM1</p></div>
+      <div><h3>Visuals, lights &amp; lasers</h3><p>TouchDesigner · HUB75 LED panels · sACN over Wi-Fi<br>Helios laser DAC · camera-based laser mapping</p></div>
+    </div>
+    <div class="qr"><img src="media/qr.svg" alt="QR code to mhellar.github.io/mr26pres"><span>mhellar.github.io/mr26pres</span><span class="insta">Reach out on Insta: <b>@mhellar</b></span></div>
+  </div>
 </section>
 </div></div>
 <script src="reveal/dist/reveal.js"></script>
